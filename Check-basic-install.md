@@ -4,10 +4,7 @@ Make Registration test:
 ```
 
 You should see several INFO messages and the last lines should be similar to the following:
-[[/docs/media/img/my5g-logo.png|ALT TEXT]]
-<p align="">
-     <img src="docs/media/img/my5G-core-RegistrationTest-OK.png"/>
-</p>
+[[https://github.com/my5G/my5G-core/blob/master/docs/media/img/my5G-core-RegistrationTest-OK.png|RegistrationTest]]
 
 Make GUTI Registration test:
 ```
@@ -15,9 +12,7 @@ Make GUTI Registration test:
 ```
 
 You should see several INFO messages and the last lines should be similar to the following:
-<p align="">
-     <img src="docs/media/img/my5G-core-GUTIRegistrationTest-OK.png"/>
-</p>
+[[https://github.com/my5G/my5G-core/blob/master/docs/media/img/my5G-core-GUTIRegistrationTest-OK.png|GUTIRegistrationTest]]
 
 Make ServiceRequest test:
 ```
@@ -25,9 +20,7 @@ Make ServiceRequest test:
 ```
 
 You should see several INFO messages and the last lines should be similar to the following:
-<p align="">
-     <img src="docs/media/img/my5G-core-ServiceRequestTest-OK.png"/>
-</p>
+[[https://github.com/my5G/my5G-core/blob/master/docs/media/img/my5G-core-ServiceRequestTest-OK.png|ServiceRequestTest]]
 
 Make XnHandover test:
 ```
@@ -35,9 +28,7 @@ Make XnHandover test:
 ```
 
 You should see several INFO messages and the last lines should be similar to the following:
-<p align="">
-     <img src="docs/media/img/my5G-core-XnHandoverTest-OK.png"/>
-</p>
+[[https://github.com/my5G/my5G-core/blob/master/docs/media/img/my5G-core-XnHandoverTest-OK.png|XnHandoverTest]]
 
 Make Deregistration test:
 ```
@@ -45,9 +36,7 @@ Make Deregistration test:
 ```
 
 You should see several INFO messages and the last lines should be similar to the following:
-<p align="">
-     <img src="docs/media/img/my5G-core-DeregistrationTest-OK.png"/>
-</p>
+[[https://github.com/my5G/my5G-core/blob/master/docs/media/img/my5G-core-DeregistrationTest-OK.png|DeregistrationTest]]
 
 Make PDUSessionReleaseRequest test:
 ```bash
@@ -55,9 +44,7 @@ Make PDUSessionReleaseRequest test:
 ```
 
 You should see several INFO messages and the last lines should be similar to the following:
-<p align="">
-     <img src="docs/media/img/my5G-core-PDUSessionReleaseRequestTest-OK.png"/>
-</p>
+[[https://github.com/my5G/my5G-core/blob/master/docs/media/img/my5G-core-PDUSessionReleaseRequestTest-OK.png|PDUSessionReleaseRequestTest]]
 
 Make Paging test:
 ```
@@ -65,19 +52,14 @@ Make Paging test:
 ```
 
 You should see several INFO messages and the last lines should be similar to the following:
-<p align="">
-     <img src="docs/media/img/my5G-core-PagingTest-OK.png"/>
-</p>
-
+[[https://github.com/my5G/my5G-core/blob/master/docs/media/img/my5G-core-PagingTest-OK.png|PagingTest]]
 
 Make N2Handover test:
 ```
 ./test.sh TestN2Handover
 ```
 You should see several INFO messages and the last lines should be similar to the following:
-<p align="">
-     <img src="docs/media/img/my5G-core-N2HandoverTest-OK.png"/>
-</p>
+[[https://github.com/my5G/my5G-core/blob/master/docs/media/img/my5G-core-N2HandoverTest-OK.png|N2HandoverTest]]
 
 Make Non3GPP test:
 ```
@@ -90,6 +72,4 @@ Make ULCL test:
 ```
 
 You should see several INFO messages and the last lines should be similar to the following:
-<p align="">
-     <img src="docs/media/img/my5G-core-ULCLTest-OK.png"/>
-</p>
+[[https://github.com/my5G/my5G-core/blob/master/docs/media/img/my5G-core-ULCLTest-OK.png|ULCLTest]]
