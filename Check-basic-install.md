@@ -4,7 +4,7 @@ Make Registration test:
 ```
 
 You should see several INFO messages and the last lines should be similar to the following:
-[[docs/media/img/my5g-logo.png|ALT TEXT]]
+[[/docs/media/img/my5g-logo.png|ALT TEXT]]
 <p align="">
      <img src="docs/media/img/my5G-core-RegistrationTest-OK.png"/>
 </p>
